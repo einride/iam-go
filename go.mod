@@ -4,10 +4,10 @@ go 1.26.11
 
 require (
 	cloud.google.com/go/iam v1.15.1
-	cloud.google.com/go/longrunning v1.3.0
-	cloud.google.com/go/spanner v1.96.1
+	cloud.google.com/go/longrunning v1.5.0
+	cloud.google.com/go/spanner v1.96.2
 	github.com/google/cel-go v0.21.0
-	go.einride.tech/aip v0.86.3
+	go.einride.tech/aip v0.86.5
 	go.einride.tech/spanner-aip v0.74.1
 	google.golang.org/api v0.316.0
 	google.golang.org/genproto v0.0.0-20261012220534-4341edf3f941
